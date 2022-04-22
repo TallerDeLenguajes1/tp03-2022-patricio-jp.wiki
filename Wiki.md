@@ -1,0 +1,3 @@
+## Wiki
+
+Una wiki es un concepto que se refiere a las páginas web cuyo contenido puede ser editado por varios usuarios. Los contenidos de dichas páginas son mantenidos por una comunidad. Suele usarse para difundir información y conocimiento acerca de un tema en particular, por lo general suelen contar con un historial de cambios posibilitando asi el poder regresar a un estado anterior de edición de los contenidos (en caso que hayan sido editados de manera incorrecta).
